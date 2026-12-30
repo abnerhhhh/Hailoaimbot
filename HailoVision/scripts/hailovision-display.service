@@ -1,0 +1,21 @@
+[Unit]
+Description=Native C++ HDMI Hailo-8L display and UART
+After=graphical.target
+Conflicts=best160-hdmi-live.service hailovision.service
+
+[Service]
+Type=simple
+User=pi
+SupplementaryGroups=video dialout
+WorkingDirectory=/home/pi/HailoVision
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/pi/.Xauthority
+Environment=QT_QPA_PLATFORM=xcb
+Environment=OPENBLAS_NUM_THREADS=1
+ExecStart=/home/pi/HailoVision/build/hailovision --config config/config.yaml --display --serial /dev/serial0
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+
+[Install]
+WantedBy=graphical.target

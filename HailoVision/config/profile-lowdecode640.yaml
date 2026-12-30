@@ -1,0 +1,30 @@
+# Native C++ pipeline profile; explicit CLI flags override YAML.
+model:
+  hef: models/best2.hef
+  labels: [body]
+  expected_arch: hailo8l
+  confidence: 0.50
+capture:
+  source: /dev/v4l/by-id/usb-MACROSILICON_2109-video-index0
+  width: 1280
+  height: 720
+  fps: 60
+  fourcc: MJPG
+  driver_buffers: 2
+  queue_capacity: 1
+  decode_reduction: 2
+inference:
+  batch_size: 1
+  max_in_flight: 2
+uart:
+  enabled: false
+  device: /dev/serial0
+  baud: 115200
+  max_detections: 1
+  # Current verified Pi configuration: serial0 -> ttyAMA0, GPIO14/15 TXD0/RXD0.
+  # UART stays off by default; enable with --serial /dev/serial0.
+display:
+  enabled: false
+postprocess:
+  mode: auto
+  iou: 0.7

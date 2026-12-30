@@ -1,0 +1,19 @@
+[Unit]
+Description=Native C++ HDMI Hailo-8L inference and UART
+After=network.target
+Conflicts=best160-hdmi-live.service hailovision-display.service
+
+[Service]
+Type=simple
+User=pi
+SupplementaryGroups=video dialout
+WorkingDirectory=/home/pi/HailoVision
+Environment=OPENBLAS_NUM_THREADS=1
+ExecStart=/home/pi/HailoVision/build/hailovision --config config/config.yaml --no-display --serial /dev/serial0
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

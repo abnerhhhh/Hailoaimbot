@@ -1,0 +1,1 @@
+This is intentionally not a HEF. The CLI must reject it with a nonzero exit code.

@@ -1,0 +1,18 @@
+# Only for a separately compiled, VERIFIED raw YOLOv5 HEF. Not best2's baked NMS.
+model:
+  hef: models/best2_raw.hef
+  labels: [body]
+  confidence: 0.5
+postprocess:
+  mode: raw-yolov5
+  raw_logits: true
+  iou: 0.7
+  raw_heads:
+    - stride: 8
+      anchors: [[10, 13], [16, 30], [33, 23]]
+    - stride: 16
+      anchors: [[30, 61], [62, 45], [59, 119]]
+    - stride: 32
+      anchors: [[116, 90], [156, 198], [373, 326]]
+uart:
+  enabled: false

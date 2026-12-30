@@ -1,0 +1,373 @@
+{
+  "source": "best.pt",
+  "source_sha256": "07bfa1aac8dbddf49db23af775737a22cd88f68bfa160cb54894406d1c57abc9",
+  "architecture": "yolov5n",
+  "classes": {
+    "0": "body"
+  },
+  "anchors_pixels": [
+    [
+      [
+        10.0,
+        13.0
+      ],
+      [
+        16.0,
+        30.0
+      ],
+      [
+        33.0,
+        23.0
+      ]
+    ],
+    [
+      [
+        30.0,
+        61.0
+      ],
+      [
+        62.0,
+        45.0
+      ],
+      [
+        59.0,
+        119.0
+      ]
+    ],
+    [
+      [
+        116.0,
+        90.0
+      ],
+      [
+        156.0,
+        198.0
+      ],
+      [
+        373.0,
+        326.0
+      ]
+    ]
+  ],
+  "stride": [
+    8.0,
+    16.0,
+    32.0
+  ],
+  "onnx_sha256": "f59f27478a46c0e3878201c078bfe3c833a199db8dc38f0aeb6797537477a670",
+  "name": "best2_320",
+  "hef_file": "best2_320.hef",
+  "hef_bytes": 5797879,
+  "hef_sha256": "ef9ef71ecc83c8cea80640ac438752dd5a18523c8c6ae91debebc3434c6cb675",
+  "hef_header": {
+    "hw_arch": "PROTO__HW_ARCH__HAILO8L",
+    "timestamp": "1795518827636",
+    "sdk_version": "3.34.0",
+    "version": "5"
+  },
+  "target": "hailo8l",
+  "dfc_version": "3.34.0",
+  "input_shape": [
+    1,
+    320,
+    320,
+    3
+  ],
+  "input_format": "RGB uint8 0..255; /255 embedded inside HEF",
+  "live_threshold": 0.5,
+  "preprocessing": "320x320 letterbox, padding 114",
+  "calibration_images": 1024,
+  "calibration_note": "Same representative game train images as original best2; original checkpoint training dataset unavailable. No dataset-wide mAP evaluation.",
+  "checkpoint_used": "../best2_hailo8l_build/best2.pt",
+  "original_model_preserved": true,
+  "nms": {
+    "nms_scores_th": 0.2,
+    "nms_iou_th": 0.7,
+    "image_dims": [
+      320,
+      320
+    ],
+    "max_proposals_per_class": 100,
+    "classes": 1,
+    "background_removal": false,
+    "bbox_decoders": [
+      {
+        "name": "best2_320/bbox_decoder_0",
+        "stride": 8,
+        "w": [
+          10.0,
+          16.0,
+          33.0
+        ],
+        "h": [
+          13.0,
+          30.0,
+          23.0
+        ],
+        "encoded_layer": "best2_320/conv47"
+      },
+      {
+        "name": "best2_320/bbox_decoder_1",
+        "stride": 16,
+        "w": [
+          30.0,
+          62.0,
+          59.0
+        ],
+        "h": [
+          61.0,
+          45.0,
+          119.0
+        ],
+        "encoded_layer": "best2_320/conv54"
+      },
+      {
+        "name": "best2_320/bbox_decoder_2",
+        "stride": 32,
+        "w": [
+          116.0,
+          156.0,
+          373.0
+        ],
+        "h": [
+          90.0,
+          198.0,
+          326.0
+        ],
+        "encoded_layer": "best2_320/conv60"
+      }
+    ]
+  },
+  "verification": {
+    "onnx_parity": {
+      "status": "passed",
+      "samples": [
+        {
+          "image": 0,
+          "max_absolute_error": 0.00054931640625,
+          "count_0_2": 2,
+          "count_0_5": 1
+        },
+        {
+          "image": 1,
+          "max_absolute_error": 0.000457763671875,
+          "count_0_2": 2,
+          "count_0_5": 1
+        },
+        {
+          "image": 2,
+          "max_absolute_error": 0.00567626953125,
+          "count_0_2": 2,
+          "count_0_5": 0
+        },
+        {
+          "image": 3,
+          "max_absolute_error": 0.00506591796875,
+          "count_0_2": 2,
+          "count_0_5": 1
+        },
+        {
+          "image": 4,
+          "max_absolute_error": 0.00732421875,
+          "count_0_2": 0,
+          "count_0_5": 0
+        },
+        {
+          "image": 5,
+          "max_absolute_error": 0.00726318359375,
+          "count_0_2": 0,
+          "count_0_5": 0
+        },
+        {
+          "image": 6,
+          "max_absolute_error": 0.00543212890625,
+          "count_0_2": 0,
+          "count_0_5": 0
+        },
+        {
+          "image": 7,
+          "max_absolute_error": 0.00640869140625,
+          "count_0_2": 1,
+          "count_0_5": 0
+        }
+      ]
+    },
+    "emulation_report": {
+      "status": "passed",
+      "samples": 8,
+      "fp_counts_0_2": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "quantized_counts_0_2": [
+        1,
+        2,
+        2,
+        4,
+        0,
+        0,
+        0,
+        1
+      ],
+      "fp_counts_0_5": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantized_counts_0_5": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "FP decoder matched PyTorch (all counts and box IoU > .999); quantized inference ran in a separate process after the combined-context run did not finish."
+    },
+    "hardware_report": {
+      "status": "executed_with_resolution_and_quantization_differences",
+      "samples": [
+        {
+          "image": 0,
+          "original_640_counts_0_5": 0,
+          "native_320_counts_0_5": 1,
+          "native_320": [
+            {
+              "class_id": 0,
+              "name": "body",
+              "confidence": 0.623529,
+              "xyxy": [
+                118.662,
+                144.482,
+                143.268,
+                181.448
+              ]
+            }
+          ],
+          "native_vs_quantized_emulator_best_iou": [
+            0.9898133618790229
+          ],
+          "original_640_box_best_iou_against_320": []
+        },
+        {
+          "image": 1,
+          "original_640_counts_0_5": 1,
+          "native_320_counts_0_5": 1,
+          "native_320": [
+            {
+              "class_id": 0,
+              "name": "body",
+              "confidence": 0.878422,
+              "xyxy": [
+                128.894,
+                133.131,
+                181.443,
+                247.731
+              ]
+            }
+          ],
+          "native_vs_quantized_emulator_best_iou": [
+            0.9704746948914573
+          ],
+          "original_640_box_best_iou_against_320": [
+            0.8371635111741694
+          ]
+        },
+        {
+          "image": 2,
+          "original_640_counts_0_5": 1,
+          "native_320_counts_0_5": 1,
+          "native_320": [
+            {
+              "class_id": 0,
+              "name": "body",
+              "confidence": 0.623529,
+              "xyxy": [
+                50.8878,
+                110.869,
+                63.9043,
+                126.151
+              ]
+            }
+          ],
+          "native_vs_quantized_emulator_best_iou": [
+            0.9399729475466667
+          ],
+          "original_640_box_best_iou_against_320": [
+            0.940086072737666
+          ]
+        },
+        {
+          "image": 3,
+          "original_640_counts_0_5": 0,
+          "native_320_counts_0_5": 1,
+          "native_320": [
+            {
+              "class_id": 0,
+              "name": "body",
+              "confidence": 0.898035,
+              "xyxy": [
+                112.746,
+                122.895,
+                220.117,
+                240.963
+              ]
+            }
+          ],
+          "native_vs_quantized_emulator_best_iou": [
+            0.9739502751894141
+          ],
+          "original_640_box_best_iou_against_320": []
+        },
+        {
+          "image": 4,
+          "original_640_counts_0_5": 1,
+          "native_320_counts_0_5": 0,
+          "native_320": [],
+          "native_vs_quantized_emulator_best_iou": [],
+          "original_640_box_best_iou_against_320": [
+            0
+          ]
+        },
+        {
+          "image": 5,
+          "original_640_counts_0_5": 0,
+          "native_320_counts_0_5": 0,
+          "native_320": [],
+          "native_vs_quantized_emulator_best_iou": [],
+          "original_640_box_best_iou_against_320": []
+        },
+        {
+          "image": 6,
+          "original_640_counts_0_5": 0,
+          "native_320_counts_0_5": 0,
+          "native_320": [],
+          "native_vs_quantized_emulator_best_iou": [],
+          "original_640_box_best_iou_against_320": []
+        },
+        {
+          "image": 7,
+          "original_640_counts_0_5": 0,
+          "native_320_counts_0_5": 0,
+          "native_320": [],
+          "native_vs_quantized_emulator_best_iou": [],
+          "original_640_box_best_iou_against_320": []
+        }
+      ],
+      "limitation": "Counts/IoU describe prediction changes; no ground-truth accuracy or mAP claim."
+    }
+  }
+}

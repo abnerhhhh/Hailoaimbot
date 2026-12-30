@@ -1,0 +1,379 @@
+{
+  "source": "best.pt",
+  "source_sha256": "07bfa1aac8dbddf49db23af775737a22cd88f68bfa160cb54894406d1c57abc9",
+  "architecture": "yolov5n",
+  "classes": {
+    "0": "body"
+  },
+  "onnx_sha256": "89cbc4329390c175e8a67169f3fee0ad6b455e0629c2fe9d9070c80241d4049b",
+  "anchors_pixels": [
+    [
+      [
+        10.0,
+        13.0
+      ],
+      [
+        16.0,
+        30.0
+      ],
+      [
+        33.0,
+        23.0
+      ]
+    ],
+    [
+      [
+        30.0,
+        61.0
+      ],
+      [
+        62.0,
+        45.0
+      ],
+      [
+        59.0,
+        119.0
+      ]
+    ],
+    [
+      [
+        116.0,
+        90.0
+      ],
+      [
+        156.0,
+        198.0
+      ],
+      [
+        373.0,
+        326.0
+      ]
+    ]
+  ],
+  "stride": [
+    8.0,
+    16.0,
+    32.0
+  ],
+  "name": "best2",
+  "hef_file": "best2.hef",
+  "hef_sha256": "98b74fc35aa80e7abaf2f3c234a5a44757f6eebf903ebcb94a8b4e98b84eff9f",
+  "hef_bytes": 7174865,
+  "hef_header": {
+    "hw_arch": "PROTO__HW_ARCH__HAILO8L",
+    "timestamp": "1795254860745",
+    "sdk_version": "3.34.0",
+    "version": "5"
+  },
+  "target": "hailo8l",
+  "dfc_version": "3.34.0",
+  "input_shape": [
+    1,
+    640,
+    640,
+    3
+  ],
+  "input_format": "RGB uint8 0..255; /255 normalization inside HEF",
+  "preprocessing": "640x640 letterbox, padding 114",
+  "optimization_level": 2,
+  "calibration_images": 1024,
+  "calibration_source": "C:/Users/sun/Music/project/rb/yolodataset/yolo/train/images",
+  "calibration_note": "Representative local game images; original model training dataset unavailable. No annotated accuracy evaluation performed.",
+  "nms": {
+    "nms_scores_th": 0.2,
+    "nms_iou_th": 0.7,
+    "image_dims": [
+      640,
+      640
+    ],
+    "max_proposals_per_class": 100,
+    "classes": 1,
+    "background_removal": false,
+    "bbox_decoders": [
+      {
+        "name": "best2/bbox_decoder_0",
+        "stride": 8,
+        "w": [
+          10.0,
+          16.0,
+          33.0
+        ],
+        "h": [
+          13.0,
+          30.0,
+          23.0
+        ],
+        "encoded_layer": "best2/conv47"
+      },
+      {
+        "name": "best2/bbox_decoder_1",
+        "stride": 16,
+        "w": [
+          30.0,
+          62.0,
+          59.0
+        ],
+        "h": [
+          61.0,
+          45.0,
+          119.0
+        ],
+        "encoded_layer": "best2/conv54"
+      },
+      {
+        "name": "best2/bbox_decoder_2",
+        "stride": 32,
+        "w": [
+          116.0,
+          156.0,
+          373.0
+        ],
+        "h": [
+          90.0,
+          198.0,
+          326.0
+        ],
+        "encoded_layer": "best2/conv60"
+      }
+    ]
+  },
+  "verification": {
+    "onnx_parity": {
+      "status": "passed",
+      "samples": [
+        {
+          "image": 0,
+          "max_absolute_error": 0.0037841796875,
+          "detections": 0
+        },
+        {
+          "image": 1,
+          "max_absolute_error": 0.0006103515625,
+          "detections": 1
+        },
+        {
+          "image": 2,
+          "max_absolute_error": 0.0023193359375,
+          "detections": 2
+        },
+        {
+          "image": 3,
+          "max_absolute_error": 0.0025634765625,
+          "detections": 0
+        },
+        {
+          "image": 4,
+          "max_absolute_error": 0.002685546875,
+          "detections": 1
+        },
+        {
+          "image": 5,
+          "max_absolute_error": 0.00311279296875,
+          "detections": 0
+        },
+        {
+          "image": 6,
+          "max_absolute_error": 0.00335693359375,
+          "detections": 0
+        },
+        {
+          "image": 7,
+          "max_absolute_error": 0.01385498046875,
+          "detections": 0
+        }
+      ]
+    },
+    "emulation_report": {
+      "samples": 8,
+      "data_split": "test; excluded from calibration",
+      "pytorch_counts": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "full_precision": {
+        "shape": [
+          8,
+          1,
+          5,
+          100
+        ],
+        "counts": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "best_iou_per_pytorch_box": [
+          0.9994388494137947,
+          0.9996899941197227,
+          0.9993387261321085,
+          0.999446218730148
+        ],
+        "max_confidence": 0.9334991574287415
+      },
+      "quantized": {
+        "shape": [
+          8,
+          1,
+          5,
+          100
+        ],
+        "counts": [
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "best_iou_per_pytorch_box": [
+          0.9473059268459303,
+          0.9508321322650186,
+          0.0,
+          0.8437378309070614
+        ],
+        "max_confidence": 0.9333333969116211
+      },
+      "status": "passed",
+      "ui_threshold_0_3_counts": {
+        "full_precision": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "quantized": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "quantization_note": "At 0.20 confidence, INT8 adds two low-confidence detections and drops one 0.212-confidence detection. At live UI threshold 0.30, counts match on all 8 images. This is not dataset-wide accuracy validation."
+    },
+    "hardware_report": {
+      "status": "passed_with_low_confidence_divergence",
+      "target": "hailo8l",
+      "samples": 8,
+      "counts_at_0_2": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "counts_at_0_5": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "strong_box_ious_vs_emulator": [
+        0.9610222578048706,
+        0.9700302481651306,
+        0.9752159714698792
+      ],
+      "strong_score_errors_vs_emulator": [
+        0.011764585971832275,
+        0.00784313678741455,
+        0.003921568393707275
+      ],
+      "maximum_nearest_box_or_score_error_at_0_2": 0.3596249520778656,
+      "limitation": "Low confidence candidates differ from emulator: image 0 score 0.298 vs hardware 0.420; image 1 secondary candidate differs. At 0.50 all strong detections match. This is deployment smoke validation, not dataset accuracy evaluation.",
+      "inference_ms": [
+        12.593096000273363,
+        11.456831000032253,
+        11.701776999871072,
+        11.692869999933464,
+        11.740665999241173,
+        11.710351000147057,
+        11.736999000277137,
+        11.711998999999196
+      ],
+      "mean_inference_ms_excluding_first": 11.678784714214478
+    },
+    "live_report": {
+      "status": "passed",
+      "model": "best2.hef",
+      "source_size": [
+        1280,
+        720
+      ],
+      "model_input": [
+        640,
+        640,
+        3
+      ],
+      "labels": [
+        "body"
+      ],
+      "seconds": 20.176429271697998,
+      "capture_fps_measured": 59.97096828710412,
+      "inference_fps_measured": 48.2741513319334,
+      "mean_inference_ms": 11.718095238095238,
+      "mean_frame_to_preview_ms": 26.304761904761904,
+      "max_detected_objects": 0
+    }
+  },
+  "live_threshold": 0.5,
+  "hardware_inference_tested": true
+}

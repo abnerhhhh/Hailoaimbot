@@ -1,0 +1,7 @@
+/build*/
+/reports/*
+!/reports/.gitkeep
+/models/*.hef
+/models/*.pt
+/models/*.onnx
+*.log
