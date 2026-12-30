@@ -19,7 +19,7 @@ Raspberry Pi 5 透過 HDMI 擷取卡接收畫面，以 Hailo-8L 執行 YOLO 物�
 
 ## Raspberry Pi 5
 
-安裝 HailoRT 4.24.0 與相符的 PCIe 驅動，再將自己的相容模型放在 `HailoVision/models/best2.hef`。預設設定使用 640×640 的 Hailo-8L HEF 與 1280×720 MJPG 擷取。換用不同的擷取卡時，請調整 `config/config.yaml` 的 `capture.source`。
+安裝 HailoRT 4.24.0 與相符的 PCIe 驅動。預設設定使用隨儲存庫提供的 [best2.hef](HailoVision/models/best2.hef)（640×640）與 1280×720 MJPG 擷取。320×320 比較模型的用途和設定見 [模型規格](HailoVision/models/README.md)。換用不同的擷取卡時，請調整 `config/config.yaml` 的 `capture.source`。
 
 ~~~bash
 cd HailoVision
@@ -46,4 +46,4 @@ Windows 上使用 Arduino CLI 與 `esp32:esp32` 板卡套件。以下指令在�
 
 ## 測試資料
 
-模型權重、歷史執行紀錄及固定測試截圖由使用者另外提供。若只有 Linux 主機，可用 `-DHAILOVISION_WITH_HAILORT=OFF` 編譯並執行不使用 NPU 的 CTest。歷史驗收文件記錄了各次測試使用的硬體與資料。
+歷史執行紀錄及固定測試截圖由使用者另外提供。若只有 Linux 主機，可用 `-DHAILOVISION_WITH_HAILORT=OFF` 編譯並執行不使用 NPU 的 CTest。歷史驗收文件記錄了各次測試使用的硬體與資料。

@@ -18,13 +18,17 @@
 及 HailoRT 4.24 的原生格式解析，對照已知圖片後再開啟 UART。
 HailoRT 的 CPU NMS 也是 C++ runtime 的一部分，不需要 Ultralytics Python 常駐。
 
-本儲存庫提供模型 metadata，`.hef` 權重由 `.gitignore` 排除。請自行準備相容權重。
-若模型未隨原始碼傳輸，在 Pi 上可從已部署檔案複製：
+## 隨儲存庫提供的模型
+
+| HEF | 輸入尺寸 | 用途 | Metadata |
+| --- | --- | --- | --- |
+| [best2.hef](best2.hef) | 640×640 | `config/config.yaml` 的預設模型 | [best2.json](best2.json) |
+| [best2_320.hef](best2_320.hef) | 320×320 | [比較測試](../docs/resolution_20261124.md)，搭配 `config/profile-test320.yaml` | [best2_320.json](best2_320.json) |
+
+從 `HailoVision/` 目錄執行以下指令，可核對兩個 HEF 並檢查預設模型。預期的 SHA-256 列於各模型的 metadata。
 
 ```bash
-cp /home/pi/best160_hdmi_live/best2.hef models/best2.hef
-cp /home/pi/best160_hdmi_live/best2.json models/best2.json
-sha256sum models/best2.hef
+sha256sum models/best2.hef models/best2_320.hef
 ./build/hailovision --check-environment --hef models/best2.hef
 ```
 

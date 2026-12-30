@@ -2,6 +2,8 @@
 /reports/*
 !/reports/.gitkeep
 /models/*.hef
+!/models/best2.hef
+!/models/best2_320.hef
 /models/*.pt
 /models/*.onnx
 *.log
