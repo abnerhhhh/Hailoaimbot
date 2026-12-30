@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="355" viewBox="0 0 960 355" role="img" aria-labelledby="title description">
+<title id="title">Hailoaimbot 系統架構</title>
+<desc id="description">HDMI 影像進入 Pi，偵測框可送至 ESP32-S3 或顯示在 Pi 桌面。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#285a9e"/></marker></defs>
+<g font-family="system-ui, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif">
+<rect x="0" y="0" width="960" height="355" rx="20" fill="#f1f6fa" stroke="none"/>
+<rect x="32" y="29" width="36" height="5" rx="2" fill="#106657" stroke="none"/>
+<text x="32" y="70" fill="#14243a" font-size="30" font-weight="700" text-anchor="start">Hailoaimbot 系統架構</text>
+<text x="32" y="102" fill="#40566d" font-size="17" font-weight="400" text-anchor="start">HDMI 影像進入 Pi，偵測框可送至 ESP32-S3 或顯示在 Pi 桌面。</text>
+<rect x="32" y="152" width="194" height="77" rx="14" fill="#ffffff" stroke="#cad8e4"/>
+<text x="129.0" y="183" fill="#14243a" font-size="19" font-weight="700" text-anchor="middle">來源電腦</text>
+<text x="129.0" y="208" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">HDMI 畫面</text>
+<rect x="266" y="152" width="194" height="77" rx="14" fill="#ffffff" stroke="#cad8e4"/>
+<text x="363.0" y="183" fill="#14243a" font-size="19" font-weight="700" text-anchor="middle">USB 擷取卡</text>
+<text x="363.0" y="208" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">V4L2 / MJPG</text>
+<rect x="500" y="152" width="194" height="77" rx="14" fill="#e3f5ef" stroke="#cad8e4"/>
+<text x="597.0" y="183" fill="#14243a" font-size="19" font-weight="700" text-anchor="middle">Raspberry Pi 5</text>
+<text x="597.0" y="208" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">C++ / Hailo-8L 推論</text>
+<rect x="734" y="152" width="194" height="77" rx="14" fill="#ffffff" stroke="#cad8e4"/>
+<text x="831.0" y="183" fill="#14243a" font-size="19" font-weight="700" text-anchor="middle">ESP32-S3</text>
+<text x="831.0" y="208" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">USB HID 滑鼠</text>
+<line x1="230" y1="190" x2="262" y2="190" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="246" y="143" fill="#285a9e" font-size="13" font-weight="400" text-anchor="middle">HDMI</text>
+<line x1="464" y1="190" x2="496" y2="190" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="480" y="143" fill="#285a9e" font-size="13" font-weight="400" text-anchor="middle">USB</text>
+<line x1="698" y1="190" x2="730" y2="190" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="714" y="143" fill="#285a9e" font-size="13" font-weight="400" text-anchor="middle">UART</text>
+<line x1="597" y1="230" x2="597" y2="261" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="500" y="266" width="194" height="65" rx="14" fill="#ffffff" stroke="#cad8e4"/>
+<text x="597.0" y="297" fill="#14243a" font-size="19" font-weight="700" text-anchor="middle">OpenCV 預覽</text>
+<text x="597.0" y="322" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">可在 Pi 桌面啟用</text>
+</g>
+</svg>

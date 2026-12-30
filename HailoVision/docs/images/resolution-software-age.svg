@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title description">
+<title id="title">解碼解析度與軟體延遲</title>
+<desc id="description">2026-11-24 短測摘錄 · 原始擷取皆為 1280×720 MJPG · software age 平均值</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#285a9e"/></marker></defs>
+<g font-family="system-ui, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif">
+<rect x="0" y="0" width="960" height="380" rx="20" fill="#f1f6fa" stroke="none"/>
+<rect x="32" y="29" width="36" height="5" rx="2" fill="#106657" stroke="none"/>
+<text x="32" y="70" fill="#14243a" font-size="30" font-weight="700" text-anchor="start">解碼解析度與軟體延遲</text>
+<text x="32" y="102" fill="#40566d" font-size="17" font-weight="400" text-anchor="start">2026-11-24 短測摘錄 · 原始擷取皆為 1280×720 MJPG · software age 平均值</text>
+<rect x="32" y="129" width="896" height="228" rx="14" fill="#fff" stroke="#cad8e4"/>
+<line x1="403.0" y1="155" x2="403.0" y2="311" stroke="#cad8e4" stroke-width="2"/>
+<text x="403.0" y="337" fill="#40566d" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<line x1="503.0" y1="155" x2="503.0" y2="311" stroke="#cad8e4" stroke-width="2"/>
+<text x="503.0" y="337" fill="#40566d" font-size="14" font-weight="400" text-anchor="middle">5</text>
+<line x1="603.0" y1="155" x2="603.0" y2="311" stroke="#cad8e4" stroke-width="2"/>
+<text x="603.0" y="337" fill="#40566d" font-size="14" font-weight="400" text-anchor="middle">10</text>
+<line x1="703.0" y1="155" x2="703.0" y2="311" stroke="#cad8e4" stroke-width="2"/>
+<text x="703.0" y="337" fill="#40566d" font-size="14" font-weight="400" text-anchor="middle">15</text>
+<line x1="803.0" y1="155" x2="803.0" y2="311" stroke="#cad8e4" stroke-width="2"/>
+<text x="803.0" y="337" fill="#40566d" font-size="14" font-weight="400" text-anchor="middle">20</text>
+<text x="829" y="337" fill="#40566d" font-size="14" font-weight="400" text-anchor="start">ms</text>
+<text x="60" y="185" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">完整解碼 · 640 模型</text>
+<rect x="403" y="165" width="362.2" height="30" rx="4" fill="#53799e" stroke="none"/>
+<text x="775.2" y="186" fill="#14243a" font-size="16" font-weight="700" text-anchor="start">18.11</text>
+<text x="60" y="235" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">半尺寸解碼 · 640 模型（選定）</text>
+<rect x="403" y="215" width="322.4" height="30" rx="4" fill="#106657" stroke="none"/>
+<text x="735.4" y="236" fill="#14243a" font-size="16" font-weight="700" text-anchor="start">16.12</text>
+<text x="60" y="285" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">四分之一尺寸解碼 · 320 模型</text>
+<rect x="403" y="265" width="192.2" height="30" rx="4" fill="#53799e" stroke="none"/>
+<text x="605.2" y="286" fill="#14243a" font-size="16" font-weight="700" text-anchor="start">9.61</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="449" viewBox="0 0 960 449" role="img" aria-labelledby="title description">
+<title id="title">物件框的四個座標</title>
+<desc id="description">原點在原始 HDMI 畫面的左上角。x 向右增加，y 向下增加。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#285a9e"/></marker></defs>
+<g font-family="system-ui, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif">
+<rect x="0" y="0" width="960" height="449" rx="20" fill="#f1f6fa" stroke="none"/>
+<rect x="32" y="29" width="36" height="5" rx="2" fill="#106657" stroke="none"/>
+<text x="32" y="70" fill="#14243a" font-size="30" font-weight="700" text-anchor="start">物件框的四個座標</text>
+<text x="32" y="102" fill="#40566d" font-size="17" font-weight="400" text-anchor="start">原點在原始 HDMI 畫面的左上角。x 向右增加，y 向下增加。</text>
+<rect x="76" y="145" width="476" height="268" rx="4" fill="#fff" stroke="#cad8e4"/>
+<line x1="76" y1="145" x2="563" y2="145" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="76" y1="145" x2="76" y2="421" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="84" y="172" fill="#40566d" font-size="16" font-weight="400" text-anchor="start">(0, 0)</text>
+<text x="534" y="136" fill="#285a9e" font-size="16" font-weight="400" text-anchor="start">x</text>
+<text x="54" y="411" fill="#285a9e" font-size="16" font-weight="400" text-anchor="start">y</text>
+<rect x="235" y="211" width="175" height="132" rx="0" fill="#dbf3ea" stroke="#106657"/>
+<text x="227" y="283" fill="#106657" font-size="18" font-weight="700" text-anchor="end">x1</text>
+<text x="418" y="283" fill="#106657" font-size="18" font-weight="700" text-anchor="start">x2</text>
+<text x="323" y="201" fill="#106657" font-size="18" font-weight="700" text-anchor="middle">y1</text>
+<text x="323" y="366" fill="#106657" font-size="18" font-weight="700" text-anchor="middle">y2</text>
+<rect x="604" y="180" width="326" height="164" rx="14" fill="#fff" stroke="#cad8e4"/>
+<text x="626" y="215" fill="#14243a" font-size="18" font-weight="700" text-anchor="start">逗號分隔，換行結束</text>
+<text x="626" y="249" fill="#106657" font-size="22" font-weight="700" text-anchor="start">x1, x2, y1, y2</text>
+<text x="626" y="289" fill="#40566d" font-size="16" font-weight="400" text-anchor="start">原始畫面大小以擷取設定為準</text>
+<text x="626" y="315" fill="#40566d" font-size="16" font-weight="400" text-anchor="start">圖中的物件框僅示意位置</text>
+</g>
+</svg>

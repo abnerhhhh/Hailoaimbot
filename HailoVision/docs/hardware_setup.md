@@ -73,7 +73,21 @@ NPU 依安裝套件提供的 udev 規則管理，不假設所有系統都有 hai
 
 ## Pi 5 的 UART 與 GPIO14/15
 
-目前實測：`/dev/serial0 -> /dev/ttyAMA10`，GPIO14/15 為 none，kernel cmdline 帶有
+### Pi 與 ESP32-S3 接線
+
+![UART 接線。Pi 的 GPIO14 TX 接 ESP32-S3 的 GPIO1 RX，兩板共地。選用回傳線由 ESP32-S3 的 GPIO2 TX 接至 Pi 的 GPIO15 RX。](images/uart-wiring.svg)
+
+| Raspberry Pi 5 | ESP32-S3（mouse2） | 用途 |
+| --- | --- | --- |
+| GPIO14 / Pin 8 / TX | GPIO1 / RX | 傳送物件框 |
+| GND | GND | 共地 |
+| GPIO15 / Pin 10 / RX | GPIO2 / TX | 需要回傳資料時才接 |
+
+兩板使用 3.3 V TTL 訊號。只接收物件框時，使用 Pi TX → ESP32-S3 RX 與共地兩條線。
+
+### Phase 1 的初始狀態與設定方法
+
+Phase 1 初測：`/dev/serial0 -> /dev/ttyAMA10`，GPIO14/15 為 none，kernel cmdline 帶有
 `console=serial0,115200`。**這不是 Pin 8/10 可直接使用的應用 UART**。
 [官方文件](https://www.raspberrypi.com/documentation/computers/configuration.html) 說明 Pi 5 預設 primary UART
 在專用三針 debug header。此機 `/boot/firmware/overlays/README` 的 `uart0-pi5` 項目則明載 GPIO14/15。

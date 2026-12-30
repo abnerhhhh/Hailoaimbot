@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img" aria-labelledby="title description">
+<title id="title">Pi 與 ESP32-S3 的 UART 接線</title>
+<desc id="description">3.3 V TTL · 115200 baud · 8N1</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#285a9e"/></marker></defs>
+<g font-family="system-ui, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif">
+<rect x="0" y="0" width="960" height="382" rx="20" fill="#f1f6fa" stroke="none"/>
+<rect x="32" y="29" width="36" height="5" rx="2" fill="#106657" stroke="none"/>
+<text x="32" y="70" fill="#14243a" font-size="30" font-weight="700" text-anchor="start">Pi 與 ESP32-S3 的 UART 接線</text>
+<text x="32" y="102" fill="#40566d" font-size="17" font-weight="400" text-anchor="start">3.3 V TTL · 115200 baud · 8N1</text>
+<rect x="32" y="130" width="284" height="226" rx="14" fill="#fff" stroke="#cad8e4"/>
+<rect x="644" y="130" width="284" height="226" rx="14" fill="#fff" stroke="#cad8e4"/>
+<text x="56" y="166" fill="#14243a" font-size="22" font-weight="700" text-anchor="start">Raspberry Pi 5</text>
+<text x="668" y="166" fill="#14243a" font-size="22" font-weight="700" text-anchor="start">ESP32-S3</text>
+<text x="56" y="213" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">GPIO14 · Pin 8 · TX</text>
+<text x="668" y="213" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">GPIO1 · RX</text>
+<text x="480" y="197" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">偵測框資料</text>
+<line x1="325" y1="208" x2="635" y2="208" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="56" y="267" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">GPIO15 · Pin 10 · RX</text>
+<text x="668" y="267" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">GPIO2 · TX</text>
+<text x="480" y="251" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">回傳線（選用）</text>
+<line x1="635" y1="262" x2="325" y2="262" stroke="#285a9e" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="5 5"/>
+<text x="56" y="321" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">GND</text>
+<text x="668" y="321" fill="#14243a" font-size="17" font-weight="600" text-anchor="start">GND</text>
+<text x="480" y="305" fill="#40566d" font-size="15" font-weight="400" text-anchor="middle">共地</text>
+<line x1="325" y1="316" x2="635" y2="316" stroke="#106657" stroke-width="2"/>
+</g>
+</svg>

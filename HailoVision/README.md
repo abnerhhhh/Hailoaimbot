@@ -8,6 +8,17 @@ Pi 專案位於 /home/pi/HailoVision。模型為 best2.hef：YOLOv5n、640×640�
 UART仍用1280×720座標。320模型已測試另存，但依使用者選擇未啟用。
 [本輪比較與回復方式](docs/resolution_20261124.md)。
 
+## 預設資料流
+
+![系統架構圖。Pi 從 USB 擷取卡接收 MJPG 影像並執行 Hailo-8L 推論，預覽與 UART 為選用輸出。](docs/images/system-overview.svg)
+
+| 階段 | 使用 `config/config.yaml` 時的規格 |
+| --- | --- |
+| 擷取 | 要求 1280×720、MJPG、60 FPS |
+| 解碼 | 半尺寸 JPEG 解碼，實際影格為 640×360 |
+| 模型輸入 | 填邊至 640×640，RGB UINT8 |
+| UART 座標 | 換算回原始 1280×720 像素座標，115200 baud，需手動啟用 |
+
 ## 編譯與啟動
 
 ~~~bash

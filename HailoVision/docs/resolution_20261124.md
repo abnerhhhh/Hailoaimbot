@@ -21,6 +21,8 @@ config/profile-lowdecode640.yaml為選定設定；config/profile-test320.yaml僅
 場景為同一電腦的即時HDMI畫面，測試順序與時間不同，不能當作嚴格固定場景的精度或效能A/B。
 FPS是實際完成結果數/elapsed，包含啟停開銷。週期統計與結束報告分開呈現。
 
+![三組 1280×720 MJPG 短測的平均軟體延遲。完整解碼與 640 模型為 18.11 ms，選定的半尺寸解碼與 640 模型為 16.12 ms，四分之一尺寸解碼與 320 模型為 9.61 ms。](images/resolution-software-age.svg)
+
 |擷取/解碼|模型輸入|時長|完整FPS|software age mean|
 |---|---|---:|---:|---:|
 |1280×720 MJPG完整解碼|640|10s|56.81|18.11ms|
